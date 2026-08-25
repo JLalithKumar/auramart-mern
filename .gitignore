@@ -1,3 +1,6 @@
+# Ignore Deployment Guide
+DEPLOYMENT.md
+
 # Dependencies
 node_modules/
 **/node_modules/
